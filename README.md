@@ -2,6 +2,8 @@
 
 SGFIG 是一个完全运行在浏览器中的 SGF 查看器和动画 GIF 导出器。棋谱读取、局面计算、Canvas 绘制和 GIF 编码全部在本地完成，不需要后端，也不会上传棋谱。
 
+SGFIG is a SGF viewer and a animated GIF exporter running completely in browser. Reading sgf, calculating positions, rendering canvas and gif encoding are all finished locally, no need for backends and will neither uploading your game to somewhere else.
+
 ## 功能
 
 - 导入或拖放 `.sgf`，支持 9、13、19 路棋盘和一个文件中的多局棋
